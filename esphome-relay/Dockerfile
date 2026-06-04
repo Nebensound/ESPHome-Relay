@@ -1,6 +1,6 @@
 # Multi-stage build: Cross-compile Rust → minimal runtime
 # Stage 1: Build (always runs on build host, cross-compiles for target)
-FROM --platform=$BUILDPLATFORM rust:1.94-bookworm AS builder
+FROM --platform=$BUILDPLATFORM rust:1.96-bookworm AS builder
 
 ARG TARGETPLATFORM
 
